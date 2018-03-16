@@ -3,3 +3,5 @@ The final product is intended to use three robotDyn microphones, ten uxcell ERM 
 The algorithm used to determine the angle of approach functions by relating the the vectors off the x and y axis to each other through the angle of a third, implicit, vector connecting the origin  directly to the target location using the law of cosines. For most forms of test data I used, this method showed positive results, accurately projecting given inputs to the correct region of the DRUMs. During the live tests however, I encountered a currently unresolved issue related to timing and the speed of the arduino. The distances involved in my system are so small relative to the speed of sound that the arrival times are effectively simultaneous from the perspective of its sensors. The mistake I made here was in neglecting to actually calculate the minimum distance my hardware required before selecting components or a general platform layout. The following versions will not suffer from the same design error.      
 
 ![](https://github.com/alexbrookslee/EARS-1/blob/master/IMG_3159.JPG)    
+
+![](https://github.com/alexbrookslee/EARS-1/blob/master/IMG_3163.JPG)
